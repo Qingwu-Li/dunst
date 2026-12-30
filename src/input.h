@@ -12,6 +12,14 @@
 
 #include <stdbool.h>
 
+struct notification;
+
+/**
+ * Get the displayed notification that currently owns built-in menu keyboard
+ * focus. This is the first displayed notification with a visible menu.
+ */
+struct notification *input_get_menu_notification(void);
+
 /**
  * Handle incoming mouse click events
  *
@@ -22,5 +30,21 @@
  *
  */
 void input_handle_click(unsigned int button, bool button_down, int mouse_x, int mouse_y);
+
+#ifdef ENABLE_WAYLAND
+/**
+ * Check whether any displayed notification currently has a visible built-in
+ * action menu.
+ */
+bool input_menu_visible(void);
+
+/**
+ * Handle incoming keyboard events
+ *
+ * @param keysym The keysym of the key
+ * @param pressed True if the key was pressed, false if it was released
+ */
+void input_handle_key(unsigned int keysym, bool pressed);
+#endif
 
 #endif

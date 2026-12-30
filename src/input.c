@@ -15,11 +15,17 @@
 #define BTN_TOUCH	(0x14a)
 #endif
 
+#ifdef ENABLE_WAYLAND
+#include <xkbcommon/xkbcommon-keysyms.h>
+#endif
+
 #include "input.h"
-#include "log.h"
+#include "dbus.h"
 #include "dmenu.h"
-#include "settings.h"
+#include "log.h"
+#include "menu.h"
 #include "queues.h"
+#include "settings.h"
 
 int get_notification_clickable_height(struct notification *n, bool first, bool last)
 {
@@ -64,6 +70,24 @@ struct notification *get_notification_at(const int y)
         return NULL;
 }
 
+static bool handle_built_in_menu_click(int x, int y)
+{
+        if (!settings.enable_menu)
+                return false;
+
+        struct notification *n = get_notification_at(y);
+        if (!n)
+                return false;
+
+        struct menu_item *item = menu_get_at(n, x, y);
+        if (!item)
+                return false;
+
+        menu_set_selected(n, item);
+        signal_action_invoked(n, item->key);
+        return true;
+}
+
 void input_handle_click(unsigned int button, bool button_down, int mouse_x, int mouse_y)
 {
         LOG_I("Pointer handle button %i: %i", button, button_down);
@@ -71,6 +95,13 @@ void input_handle_click(unsigned int button, bool button_down, int mouse_x, int 
         if (button_down) {
                 // make sure it only reacts on button release
                 return;
+        }
+
+        if ((button == BTN_LEFT || button == BTN_TOUCH) && settings.enable_menu) {
+                if (handle_built_in_menu_click(mouse_x, mouse_y)) {
+                        wake_up();
+                        return;
+                }
         }
 
         enum mouse_action *acts;
@@ -128,3 +159,61 @@ void input_handle_click(unsigned int button, bool button_down, int mouse_x, int 
 
         wake_up();
 }
+
+struct notification *input_get_menu_notification(void)
+{
+        for (const GList *iter = queues_get_displayed(); iter; iter = iter->next) {
+                struct notification *n = iter->data;
+                if (n && n->menu_per_row > 0 && menu_get_count(n) > 0)
+                        return n;
+        }
+        return NULL;
+}
+
+#ifdef ENABLE_WAYLAND
+bool input_menu_visible(void)
+{
+        return input_get_menu_notification() != NULL;
+}
+
+void input_handle_key(unsigned int keysym, bool pressed)
+{
+        if (!pressed || !settings.enable_menu || !settings.menu_key_navigation)
+                return;
+
+        struct notification *n = input_get_menu_notification();
+        if (!n)
+                return;
+
+        bool changed = false;
+
+        switch (keysym) {
+                case XKB_KEY_Left:
+                        changed = menu_move_selection(n, MENU_DIRECTION_LEFT);
+                        break;
+                case XKB_KEY_Right:
+                        changed = menu_move_selection(n, MENU_DIRECTION_RIGHT);
+                        break;
+                case XKB_KEY_Up:
+                        changed = menu_move_selection(n, MENU_DIRECTION_UP);
+                        break;
+                case XKB_KEY_Down:
+                        changed = menu_move_selection(n, MENU_DIRECTION_DOWN);
+                        break;
+                case XKB_KEY_Return:
+                case XKB_KEY_KP_Enter: {
+                        struct menu_item *item = menu_get_selected(n);
+                        if (item) {
+                                signal_action_invoked(n, item->key);
+                                changed = true;
+                        }
+                        break;
+                }
+                default:
+                        return;
+        }
+
+        if (changed)
+                wake_up();
+}
+#endif
