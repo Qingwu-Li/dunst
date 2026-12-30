@@ -150,6 +150,34 @@ TEST test_notification_at(void)
         PASS();
 }
 
+TEST test_menu_notification_skips_head_without_menu(void)
+{
+        queues_init();
+
+        struct notification *plain = test_notification("plain", 10);
+        struct notification *menu1 = test_notification("menu1", 10);
+        struct notification *menu2 = test_notification("menu2", 10);
+        g_hash_table_insert(menu1->actions, g_strdup("key1"), g_strdup("Label 1"));
+        g_hash_table_insert(menu2->actions, g_strdup("key2"), g_strdup("Label 2"));
+        ASSERT(menu_init(menu1));
+        ASSERT(menu_init(menu2));
+        menu1->menu_per_row = 1;
+        menu2->menu_per_row = 1;
+
+        queues_notification_insert(plain, STATUS_NORMAL);
+        queues_notification_insert(menu1, STATUS_NORMAL);
+        queues_notification_insert(menu2, STATUS_NORMAL);
+        queues_update(STATUS_NORMAL, time_monotonic_now());
+
+        ASSERT(input_get_menu_notification() == menu1);
+#ifdef ENABLE_WAYLAND
+        ASSERT(input_menu_visible());
+#endif
+
+        queues_teardown();
+        PASS();
+}
+
 SUITE(suite_input)
 {
         SHUFFLE_TESTS(time(NULL), {
@@ -158,5 +186,6 @@ SUITE(suite_input)
                         RUN_TEST(test_get_notification_clickable_height_last);
                         RUN_TEST(test_get_notification_clickable_height_gaps);
                         RUN_TEST(test_notification_at);
+                        RUN_TEST(test_menu_notification_skips_head_without_menu);
         });
 }
