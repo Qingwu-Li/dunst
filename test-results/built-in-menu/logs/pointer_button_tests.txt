@@ -1,0 +1,3 @@
+PASS	right_click_follows_config	button=3 click=(159,88) output=[2] visible=[]
+PASS	middle_click_follows_config	button=2 click=(159,88) output=[2] visible=[]
+PASS	bar_buttons_keep_notification	middle=[] right=[] left=[act1]

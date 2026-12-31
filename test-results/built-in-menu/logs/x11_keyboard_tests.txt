@@ -1,0 +1,3 @@
+PASS	x11_arrows_kp_enter	Right+Down+Left+Up+KP_Enter output=[a0]
+PASS	x11_return_key	Right+Return output=[cancel]
+PASS	x11_multi_notification	first=[a2] second=[]

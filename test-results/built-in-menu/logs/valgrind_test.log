@@ -6,350 +6,352 @@ TESTDIR=./test valgrind \
 	--num-callers=40 \
 	--error-exitcode=123 \
 	./test/test -v
-==464== Memcheck, a memory error detector
-==464== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
-==464== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
-==464== Command: ./test/test -v
-==464== 
+==463== Memcheck, a memory error detector
+==463== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==463== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==463== Command: ./test/test -v
+==463== 
 
 * Suite suite_utils:
-PASS test_string_replace_char:  (927 ticks, 0.001 sec)
-PASS test_string_replace_all:  (1874 ticks, 0.002 sec)
-PASS test_string_append:  (2110 ticks, 0.002 sec)
-PASS test_string_strip_quotes:  (747 ticks, 0.001 sec)
-PASS test_string_strip_delimited:  (2005 ticks, 0.002 sec)
-PASS test_string_to_path:  (26629 ticks, 0.027 sec)
-PASS test_string_to_time:  (1255 ticks, 0.001 sec)
+PASS test_string_replace_char:  (941 ticks, 0.001 sec)
+PASS test_string_replace_all:  (1854 ticks, 0.002 sec)
+PASS test_string_append:  (2052 ticks, 0.002 sec)
+PASS test_string_strip_quotes:  (745 ticks, 0.001 sec)
+PASS test_string_strip_delimited:  (1987 ticks, 0.002 sec)
+PASS test_string_to_path:  (26616 ticks, 0.027 sec)
+PASS test_string_to_time:  (2802 ticks, 0.003 sec)
 
-7 tests - 7 passed, 0 failed, 0 skipped (52211 ticks, 0.052 sec)
+7 tests - 7 passed, 0 failed, 0 skipped (48891 ticks, 0.049 sec)
 
 * Suite suite_option_parser:
-PASS test_cmdline_get_string:  (3127 ticks, 0.003 sec)
-PASS test_cmdline_get_list:  (2407 ticks, 0.002 sec)
-PASS test_cmdline_get_path:  (1027 ticks, 0.001 sec)
-PASS test_cmdline_get_int:  (1302 ticks, 0.001 sec)
-PASS test_cmdline_get_double:  (5475 ticks, 0.005 sec)
-PASS test_cmdline_get_bool:  (1084 ticks, 0.001 sec)
-PASS test_cmdline_create_usage:  (992 ticks, 0.001 sec)
-PASS test_string_to_int:  (1492 ticks, 0.001 sec)
-PASS test_string_to_int_invalid:  (1015 ticks, 0.001 sec)
-PASS test_string_to_double:  (980 ticks, 0.001 sec)
-PASS test_string_to_double_invalid:  (1066 ticks, 0.001 sec)
-PASS test_string_to_enum:  (625 ticks, 0.001 sec)
-PASS test_string_to_enum_invalid:  (820 ticks, 0.001 sec)
-PASS test_string_to_boolean:  (978 ticks, 0.001 sec)
-PASS test_string_to_boolean_invalid:  (754 ticks, 0.001 sec)
-PASS test_string_to_list:  (1575 ticks, 0.002 sec)
-PASS test_string_to_list_invalid:  (1368 ticks, 0.001 sec)
-PASS test_string_to_time:  (1062 ticks, 0.001 sec)
-PASS test_string_to_time_invalid:  (975 ticks, 0.001 sec)
-PASS test_string_to_path:  (4527 ticks, 0.005 sec)
-PASS test_string_to_corners:  (3178 ticks, 0.003 sec)
-PASS test_string_to_corners_invalid:  (1119 ticks, 0.001 sec)
-PASS test_string_to_sepcolor:  (3589 ticks, 0.004 sec)
-PASS test_string_to_sepcolor_invalid:  (2980 ticks, 0.003 sec)
-PASS test_string_to_color:  (2680 ticks, 0.003 sec)
-PASS test_string_to_color_invalid:  (1166 ticks, 0.001 sec)
-PASS test_string_to_gradient:  (6182 ticks, 0.006 sec)
-PASS test_enum_size:  (97 ticks, 0.000 sec)
-PASS test_string_to_length:  (1432 ticks, 0.001 sec)
-PASS test_string_to_length_invalid:  (1308 ticks, 0.001 sec)
-PASS test_string_to_maybe_int:  (1121 ticks, 0.001 sec)
+PASS test_cmdline_get_string:  (2568 ticks, 0.003 sec)
+PASS test_cmdline_get_list:  (2371 ticks, 0.002 sec)
+PASS test_cmdline_get_path:  (1007 ticks, 0.001 sec)
+PASS test_cmdline_get_int:  (1320 ticks, 0.001 sec)
+PASS test_cmdline_get_double:  (5310 ticks, 0.005 sec)
+PASS test_cmdline_get_bool:  (877 ticks, 0.001 sec)
+PASS test_cmdline_create_usage:  (1782 ticks, 0.002 sec)
+PASS test_string_to_int:  (1993 ticks, 0.002 sec)
+PASS test_string_to_int_invalid:  (1027 ticks, 0.001 sec)
+PASS test_string_to_double:  (994 ticks, 0.001 sec)
+PASS test_string_to_double_invalid:  (1068 ticks, 0.001 sec)
+PASS test_string_to_enum:  (618 ticks, 0.001 sec)
+PASS test_string_to_enum_invalid:  (813 ticks, 0.001 sec)
+PASS test_string_to_boolean:  (976 ticks, 0.001 sec)
+PASS test_string_to_boolean_invalid:  (758 ticks, 0.001 sec)
+PASS test_string_to_list:  (1587 ticks, 0.002 sec)
+PASS test_string_to_list_invalid:  (1407 ticks, 0.001 sec)
+PASS test_string_to_time:  (1069 ticks, 0.001 sec)
+PASS test_string_to_time_invalid:  (967 ticks, 0.001 sec)
+PASS test_string_to_path:  (3625 ticks, 0.004 sec)
+PASS test_string_to_corners:  (1607 ticks, 0.002 sec)
+PASS test_string_to_corners_invalid:  (1089 ticks, 0.001 sec)
+PASS test_string_to_sepcolor:  (3511 ticks, 0.004 sec)
+PASS test_string_to_sepcolor_invalid:  (1520 ticks, 0.002 sec)
+PASS test_string_to_color:  (1872 ticks, 0.002 sec)
+PASS test_string_to_color_invalid:  (1066 ticks, 0.001 sec)
+PASS test_string_to_gradient:  (5773 ticks, 0.006 sec)
+PASS test_enum_size:  (93 ticks, 0.000 sec)
+PASS test_string_to_length:  (1608 ticks, 0.002 sec)
+PASS test_string_to_length_invalid:  (3723 ticks, 0.004 sec)
+PASS test_string_to_maybe_int:  (1363 ticks, 0.001 sec)
 
-31 tests - 31 passed, 0 failed, 0 skipped (61932 ticks, 0.062 sec)
+31 tests - 31 passed, 0 failed, 0 skipped (59857 ticks, 0.060 sec)
 
 * Suite suite_notification:
-PASS test_notification_is_duplicate:  (3955 ticks, 0.004 sec)
-PASS test_notification_replace_single_field:  (3238 ticks, 0.003 sec)
+PASS test_notification_is_duplicate:  (4081 ticks, 0.004 sec)
+PASS test_notification_replace_single_field:  (3196 ticks, 0.003 sec)
 PASS test_notification_referencing:  (535 ticks, 0.001 sec)
 Failed to load image: Couldn’t recognize the image file format for file “/work/test/data/icons/valid.svg”
 Failed to load SVG icon, falling back to PNG
-PASS test_notification_icon_scaling_toosmall:  (216715 ticks, 0.217 sec)
-PASS test_notification_icon_scaling_toolarge:  (6575 ticks, 0.007 sec)
-PASS test_notification_icon_scaling_notconfigured:  (2451 ticks, 0.002 sec)
-PASS test_notification_icon_scaling_notneeded:  (1773 ticks, 0.002 sec)
-PASS test_notification_format_message:  (1100 ticks, 0.001 sec)
-PASS test_notification_format_message:  (148 ticks, 0.000 sec)
+PASS test_notification_icon_scaling_toosmall:  (220472 ticks, 0.220 sec)
+PASS test_notification_icon_scaling_toolarge:  (3345 ticks, 0.003 sec)
+PASS test_notification_icon_scaling_notconfigured:  (2414 ticks, 0.002 sec)
+PASS test_notification_icon_scaling_notneeded:  (3223 ticks, 0.003 sec)
+PASS test_notification_format_message:  (1074 ticks, 0.001 sec)
+PASS test_notification_format_message:  (137 ticks, 0.000 sec)
 PASS test_notification_format_message:  (65 ticks, 0.000 sec)
-PASS test_notification_format_message:  (58 ticks, 0.000 sec)
-PASS test_notification_format_message:  (208 ticks, 0.000 sec)
-PASS test_notification_format_message:  (474 ticks, 0.000 sec)
-PASS test_notification_format_message:  (56 ticks, 0.000 sec)
-PASS test_notification_format_message:  (414 ticks, 0.000 sec)
-PASS test_notification_format_message:  (135 ticks, 0.000 sec)
-PASS test_notification_format_message:  (101 ticks, 0.000 sec)
-PASS test_notification_format_message:  (104 ticks, 0.000 sec)
-PASS test_notification_format_message:  (439 ticks, 0.000 sec)
-PASS test_notification_maxlength:  (2015 ticks, 0.002 sec)
+PASS test_notification_format_message:  (52 ticks, 0.000 sec)
+PASS test_notification_format_message:  (191 ticks, 0.000 sec)
+PASS test_notification_format_message:  (384 ticks, 0.000 sec)
+PASS test_notification_format_message:  (49 ticks, 0.000 sec)
+PASS test_notification_format_message:  (340 ticks, 0.000 sec)
+PASS test_notification_format_message:  (117 ticks, 0.000 sec)
+PASS test_notification_format_message:  (103 ticks, 0.000 sec)
+PASS test_notification_format_message:  (109 ticks, 0.000 sec)
+PASS test_notification_format_message:  (438 ticks, 0.000 sec)
+PASS test_notification_maxlength:  (3172 ticks, 0.003 sec)
 
-20 tests - 20 passed, 0 failed, 0 skipped (242237 ticks, 0.242 sec)
+20 tests - 20 passed, 0 failed, 0 skipped (245241 ticks, 0.245 sec)
 
 * Suite suite_markup:
-PASS test_markup_strip:  (898 ticks, 0.001 sec)
-PASS helper_markup_strip_a:  (1531 ticks, 0.002 sec)
+PASS test_markup_strip:  (1404 ticks, 0.001 sec)
+PASS helper_markup_strip_a:  (1549 ticks, 0.002 sec)
 PASS helper_markup_strip_a:  (177 ticks, 0.000 sec)
-PASS helper_markup_strip_a:  (233 ticks, 0.000 sec)
-PASS helper_markup_strip_a:  (233 ticks, 0.000 sec)
-PASS helper_markup_strip_a:  (169 ticks, 0.000 sec)
-PASS helper_markup_strip_a:  (163 ticks, 0.000 sec)
-PASS helper_markup_strip_a:  (603 ticks, 0.001 sec)
-PASS helper_markup_strip_a:  (170 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (2335 ticks, 0.002 sec)
-PASS helper_markup_strip_img:  (645 ticks, 0.001 sec)
-PASS helper_markup_strip_img:  (940 ticks, 0.001 sec)
-PASS helper_markup_strip_img:  (369 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (257 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (172 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (187 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (156 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (206 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (149 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (167 ticks, 0.000 sec)
+PASS helper_markup_strip_a:  (227 ticks, 0.000 sec)
+PASS helper_markup_strip_a:  (234 ticks, 0.000 sec)
+PASS helper_markup_strip_a:  (166 ticks, 0.000 sec)
+PASS helper_markup_strip_a:  (161 ticks, 0.000 sec)
+PASS helper_markup_strip_a:  (596 ticks, 0.001 sec)
+PASS helper_markup_strip_a:  (178 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (1321 ticks, 0.001 sec)
+PASS helper_markup_strip_img:  (965 ticks, 0.001 sec)
+PASS helper_markup_strip_img:  (954 ticks, 0.001 sec)
+PASS helper_markup_strip_img:  (379 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (256 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (162 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (190 ticks, 0.000 sec)
 PASS helper_markup_strip_img:  (153 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (158 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (158 ticks, 0.000 sec)
-PASS helper_markup_strip_img:  (363 ticks, 0.000 sec)
-PASS test_markup_transform:  (4259 ticks, 0.004 sec)
+PASS helper_markup_strip_img:  (196 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (150 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (168 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (163 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (157 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (162 ticks, 0.000 sec)
+PASS helper_markup_strip_img:  (351 ticks, 0.000 sec)
+PASS test_markup_transform:  (4240 ticks, 0.004 sec)
 
-25 tests - 25 passed, 0 failed, 0 skipped (16637 ticks, 0.017 sec)
+25 tests - 25 passed, 0 failed, 0 skipped (16627 ticks, 0.017 sec)
 
 * Suite suite_misc:
-PASS assert_version_number:  (94 ticks, 0.000 sec)
+PASS assert_version_number:  (92 ticks, 0.000 sec)
 
-1 test - 1 passed, 0 failed, 0 skipped (161 ticks, 0.000 sec)
+1 test - 1 passed, 0 failed, 0 skipped (164 ticks, 0.000 sec)
 
 * Suite suite_icon:
 Icon path: /work/test/data
-PASS test_get_path_from_icon_null:  (100 ticks, 0.000 sec)
-PASS test_get_path_from_icon_name_full:  (635 ticks, 0.001 sec)
-PASS test_icon_size_clamp_not_necessary:  (408 ticks, 0.000 sec)
-PASS test_icon_size_clamp_too_small:  (314 ticks, 0.000 sec)
-PASS test_icon_size_clamp_not_necessary:  (122 ticks, 0.000 sec)
-PASS test_icon_size_clamp_too_big:  (306 ticks, 0.000 sec)
-PASS test_icon_size_clamp_too_small_then_too_big:  (283 ticks, 0.000 sec)
-PASS test_icon_size_clamp_too_small:  (123 ticks, 0.000 sec)
-PASS test_icon_size_clamp_not_necessary:  (127 ticks, 0.000 sec)
-PASS test_icon_size_clamp_not_necessary:  (114 ticks, 0.000 sec)
-PASS test_icon_size_clamp_too_big:  (113 ticks, 0.000 sec)
+PASS test_get_path_from_icon_null:  (93 ticks, 0.000 sec)
+PASS test_get_path_from_icon_name_full:  (645 ticks, 0.001 sec)
+PASS test_icon_size_clamp_not_necessary:  (404 ticks, 0.000 sec)
+PASS test_icon_size_clamp_too_small:  (315 ticks, 0.000 sec)
+PASS test_icon_size_clamp_not_necessary:  (120 ticks, 0.000 sec)
+PASS test_icon_size_clamp_too_big:  (303 ticks, 0.000 sec)
+PASS test_icon_size_clamp_too_small_then_too_big:  (280 ticks, 0.000 sec)
+PASS test_icon_size_clamp_too_small:  (122 ticks, 0.000 sec)
+PASS test_icon_size_clamp_not_necessary:  (119 ticks, 0.000 sec)
+PASS test_icon_size_clamp_not_necessary:  (109 ticks, 0.000 sec)
+PASS test_icon_size_clamp_too_big:  (115 ticks, 0.000 sec)
 
-11 tests - 11 passed, 0 failed, 0 skipped (4434 ticks, 0.004 sec)
+11 tests - 11 passed, 0 failed, 0 skipped (4403 ticks, 0.004 sec)
 
 * Suite suite_queues:
-PASS test_datachange_beginning_empty:  (961 ticks, 0.001 sec)
-PASS test_datachange_endless:  (55797 ticks, 0.056 sec)
-PASS test_datachange_endless_agethreshold:  (1340 ticks, 0.001 sec)
-PASS test_datachange_agethreshold_at_second:  (3172 ticks, 0.003 sec)
-PASS test_datachange_queues:  (2036 ticks, 0.002 sec)
-PASS test_datachange_ttl:  (2073 ticks, 0.002 sec)
-PASS test_queue_history_clear:  (1481 ticks, 0.001 sec)
-PASS test_queue_history_overfull:  (2875 ticks, 0.003 sec)
-PASS test_queue_history_pushall:  (4117 ticks, 0.004 sec)
-PASS test_queue_history_remove_by_id:  (2110 ticks, 0.002 sec)
-PASS test_queue_init:  (293 ticks, 0.000 sec)
-PASS test_queue_insert_id_invalid:  (999 ticks, 0.001 sec)
-PASS test_queue_insert_id_replacement:  (3092 ticks, 0.003 sec)
-PASS test_queue_insert_id_valid_newid:  (1265 ticks, 0.001 sec)
-PASS test_queue_length:  (1667 ticks, 0.002 sec)
-PASS test_queue_notification_close:  (2210 ticks, 0.002 sec)
-PASS test_queue_notification_close_histignore:  (2181 ticks, 0.002 sec)
-PASS test_queue_notification_skip_display:  (1115 ticks, 0.001 sec)
-PASS test_queue_notification_skip_display_redisplayed:  (1781 ticks, 0.002 sec)
-PASS test_queue_notification_skip_display_redisplayed_by_random_id:  (3396 ticks, 0.003 sec)
-PASS test_queue_stacking:  (3256 ticks, 0.003 sec)
-PASS test_queue_stacktag:  (2700 ticks, 0.003 sec)
-PASS test_queue_different_stacktag:  (1829 ticks, 0.002 sec)
-PASS test_queue_stacktag_different_appid:  (1816 ticks, 0.002 sec)
-PASS test_queue_teardown:  (769 ticks, 0.001 sec)
-PASS test_queue_timeout:  (2664 ticks, 0.003 sec)
-PASS test_queues_update_fullscreen:  (3724 ticks, 0.004 sec)
-PASS test_queues_update_paused:  (6247 ticks, 0.006 sec)
-PASS test_queues_update_pause_level:  (3451 ticks, 0.003 sec)
-PASS test_queues_update_seep_showlowurg:  (2668 ticks, 0.003 sec)
-PASS test_queues_update_seep_suppress:  (3173 ticks, 0.003 sec)
-PASS test_queues_update_suppress:  (2462 ticks, 0.002 sec)
-PASS test_queues_update_seeping:  (5042 ticks, 0.005 sec)
-PASS test_queues_update_xmore:  (2781 ticks, 0.003 sec)
+PASS test_datachange_beginning_empty:  (959 ticks, 0.001 sec)
+PASS test_datachange_endless:  (54890 ticks, 0.055 sec)
+PASS test_datachange_endless_agethreshold:  (1140 ticks, 0.001 sec)
+PASS test_datachange_agethreshold_at_second:  (3218 ticks, 0.003 sec)
+PASS test_datachange_queues:  (2659 ticks, 0.003 sec)
+PASS test_datachange_ttl:  (2206 ticks, 0.002 sec)
+PASS test_queue_history_clear:  (1475 ticks, 0.001 sec)
+PASS test_queue_history_overfull:  (2864 ticks, 0.003 sec)
+PASS test_queue_history_pushall:  (8991 ticks, 0.009 sec)
+PASS test_queue_history_remove_by_id:  (2083 ticks, 0.002 sec)
+PASS test_queue_init:  (313 ticks, 0.000 sec)
+PASS test_queue_insert_id_invalid:  (1040 ticks, 0.001 sec)
+PASS test_queue_insert_id_replacement:  (2787 ticks, 0.003 sec)
+PASS test_queue_insert_id_valid_newid:  (770 ticks, 0.001 sec)
+PASS test_queue_length:  (1748 ticks, 0.002 sec)
+PASS test_queue_notification_close:  (2398 ticks, 0.002 sec)
+PASS test_queue_notification_close_histignore:  (2332 ticks, 0.002 sec)
+PASS test_queue_notification_skip_display:  (1169 ticks, 0.001 sec)
+PASS test_queue_notification_skip_display_redisplayed:  (1827 ticks, 0.002 sec)
+PASS test_queue_notification_skip_display_redisplayed_by_random_id:  (3473 ticks, 0.003 sec)
+PASS test_queue_stacking:  (2594 ticks, 0.003 sec)
+PASS test_queue_stacktag:  (2547 ticks, 0.003 sec)
+PASS test_queue_different_stacktag:  (1845 ticks, 0.002 sec)
+PASS test_queue_stacktag_different_appid:  (1863 ticks, 0.002 sec)
+PASS test_queue_teardown:  (754 ticks, 0.001 sec)
+PASS test_queue_timeout:  (2452 ticks, 0.002 sec)
+PASS test_queues_update_fullscreen:  (4569 ticks, 0.005 sec)
+PASS test_queues_update_paused:  (2273 ticks, 0.002 sec)
+PASS test_queues_update_pause_level:  (3342 ticks, 0.003 sec)
+PASS test_queues_update_seep_showlowurg:  (2608 ticks, 0.003 sec)
+PASS test_queues_update_seep_suppress:  (3851 ticks, 0.004 sec)
+PASS test_queues_update_suppress:  (2405 ticks, 0.002 sec)
+PASS test_queues_update_seeping:  (5408 ticks, 0.005 sec)
+PASS test_queues_update_xmore:  (2768 ticks, 0.003 sec)
 PASS test_queues_timeout_before_paused:  (1013 ticks, 0.001 sec)
-PASS test_queue_find_by_id:  (1541 ticks, 0.002 sec)
-PASS test_queue_no_sort_and_pause:  (3294 ticks, 0.003 sec)
-PASS test_queue_get_history:  (1598 ticks, 0.002 sec)
+PASS test_queue_find_by_id:  (2054 ticks, 0.002 sec)
+PASS test_queue_no_sort_and_pause:  (3572 ticks, 0.004 sec)
+PASS test_queue_get_history:  (1636 ticks, 0.002 sec)
 
-38 tests - 38 passed, 0 failed, 0 skipped (147459 ticks, 0.147 sec)
+38 tests - 38 passed, 0 failed, 0 skipped (149681 ticks, 0.150 sec)
 
 * Suite suite_dunst:
-PASS test_dunst_status:  (517 ticks, 0.001 sec)
+PASS test_dunst_status:  (524 ticks, 0.001 sec)
 
-1 test - 1 passed, 0 failed, 0 skipped (600 ticks, 0.001 sec)
+1 test - 1 passed, 0 failed, 0 skipped (599 ticks, 0.001 sec)
 
 * Suite suite_log:
-PASS test_log_level:  (1279 ticks, 0.001 sec)
-PASS test_log_level:  (296 ticks, 0.000 sec)
-PASS test_log_level:  (165 ticks, 0.000 sec)
-PASS test_log_level:  (177 ticks, 0.000 sec)
-PASS test_log_level:  (246 ticks, 0.000 sec)
-PASS test_log_level:  (213 ticks, 0.000 sec)
+PASS test_log_level:  (1276 ticks, 0.001 sec)
+PASS test_log_level:  (297 ticks, 0.000 sec)
+PASS test_log_level:  (166 ticks, 0.000 sec)
+PASS test_log_level:  (156 ticks, 0.000 sec)
+PASS test_log_level:  (184 ticks, 0.000 sec)
+PASS test_log_level:  (196 ticks, 0.000 sec)
 
-6 tests - 6 passed, 0 failed, 0 skipped (2885 ticks, 0.003 sec)
+6 tests - 6 passed, 0 failed, 0 skipped (2739 ticks, 0.003 sec)
 
 * Suite suite_dmenu:
-PASS test_extract_urls_from_empty_string:  (853 ticks, 0.001 sec)
-PASS test_extract_urls_from_no_urls_string:  (395 ticks, 0.000 sec)
-PASS test_extract_urls_from_one_url_string:  (3345 ticks, 0.003 sec)
-PASS test_extract_urls_from_two_url_string:  (356 ticks, 0.000 sec)
-PASS test_extract_urls_from_one_url_port:  (263 ticks, 0.000 sec)
-PASS test_extract_urls_from_one_url_path:  (251 ticks, 0.000 sec)
-PASS test_extract_urls_from_one_url_anchor:  (263 ticks, 0.000 sec)
+PASS test_extract_urls_from_empty_string:  (523 ticks, 0.001 sec)
+PASS test_extract_urls_from_no_urls_string:  (254 ticks, 0.000 sec)
+PASS test_extract_urls_from_one_url_string:  (3315 ticks, 0.003 sec)
+PASS test_extract_urls_from_two_url_string:  (365 ticks, 0.000 sec)
+PASS test_extract_urls_from_one_url_port:  (261 ticks, 0.000 sec)
+PASS test_extract_urls_from_one_url_path:  (245 ticks, 0.000 sec)
+PASS test_extract_urls_from_one_url_anchor:  (267 ticks, 0.000 sec)
 
-7 tests - 7 passed, 0 failed, 0 skipped (6311 ticks, 0.006 sec)
+7 tests - 7 passed, 0 failed, 0 skipped (5753 ticks, 0.006 sec)
 
 * Suite suite_menu:
-PASS test_menu_init_empty:  (859 ticks, 0.001 sec)
-PASS test_menu_init_and_lookup:  (5211 ticks, 0.005 sec)
-PASS test_menu_hit_testing:  (1653 ticks, 0.002 sec)
-PASS test_menu_preserves_action_order:  (1926 ticks, 0.002 sec)
-PASS test_menu_keyboard_selection:  (2771 ticks, 0.003 sec)
-PASS test_menu_keyboard_incomplete_last_row:  (1307 ticks, 0.001 sec)
-PASS test_menu_single_item_does_not_move:  (726 ticks, 0.001 sec)
-PASS test_menu_invalidated_with_actions:  (1267 ticks, 0.001 sec)
+PASS test_menu_init_empty:  (842 ticks, 0.001 sec)
+PASS test_menu_init_and_lookup:  (5156 ticks, 0.005 sec)
+PASS test_menu_hit_testing:  (1832 ticks, 0.002 sec)
+PASS test_menu_preserves_action_order:  (2079 ticks, 0.002 sec)
+PASS test_menu_keyboard_selection:  (2806 ticks, 0.003 sec)
+PASS test_menu_keyboard_incomplete_last_row:  (1182 ticks, 0.001 sec)
+PASS test_menu_single_item_does_not_move:  (685 ticks, 0.001 sec)
+PASS test_menu_invalidated_with_actions:  (1228 ticks, 0.001 sec)
 
-8 tests - 8 passed, 0 failed, 0 skipped (16420 ticks, 0.016 sec)
+8 tests - 8 passed, 0 failed, 0 skipped (16520 ticks, 0.017 sec)
 
 * Suite suite_settings_data:
-PASS test_names_valid:  (1860 ticks, 0.002 sec)
-PASS test_description_valid:  (1180 ticks, 0.001 sec)
-PASS test_type_valid:  (782 ticks, 0.001 sec)
-PASS test_section_valid:  (1153 ticks, 0.001 sec)
-PASS test_default_value_valid:  (1185 ticks, 0.001 sec)
-PASS test_value_non_null:  (750 ticks, 0.001 sec)
-PASS test_valid_parser_and_data_per_type:  (2224 ticks, 0.002 sec)
+PASS test_names_valid:  (1309 ticks, 0.001 sec)
+PASS test_description_valid:  (1336 ticks, 0.001 sec)
+PASS test_type_valid:  (863 ticks, 0.001 sec)
+PASS test_section_valid:  (1356 ticks, 0.001 sec)
+PASS test_default_value_valid:  (2813 ticks, 0.003 sec)
+PASS test_value_non_null:  (830 ticks, 0.001 sec)
+PASS test_valid_parser_and_data_per_type:  (2091 ticks, 0.002 sec)
 
-7 tests - 7 passed, 0 failed, 0 skipped (9700 ticks, 0.010 sec)
+7 tests - 7 passed, 0 failed, 0 skipped (11262 ticks, 0.011 sec)
 
 * Suite suite_dbus:
-PASS test_dbus_init:  (371622 ticks, 0.372 sec)
-PASS test_get_fdn_daemon_info:  (123023 ticks, 0.123 sec)
-PASS test_dbus_cb_dunst_Properties_Get:  (1294 ticks, 0.001 sec)
-PASS test_dbus_cb_dunst_Properties_Set:  (28383 ticks, 0.028 sec)
-PASS test_dbus_cb_dunst_Properties_Set_pause_level:  (11502 ticks, 0.012 sec)
-PASS test_empty_notification:  (16056 ticks, 0.016 sec)
-PASS test_basic_notification:  (10246 ticks, 0.010 sec)
-PASS test_invalid_notification:  (602 ticks, 0.001 sec)
-PASS test_hint_transient:  (61132 ticks, 0.061 sec)
-PASS test_hint_progress:  (53254 ticks, 0.053 sec)
-PASS test_hint_icons:  (7600 ticks, 0.008 sec)
-PASS test_hint_category:  (6990 ticks, 0.007 sec)
-PASS test_hint_desktop_entry:  (25412 ticks, 0.025 sec)
-PASS test_hint_urgency:  (73517 ticks, 0.074 sec)
-PASS test_hint_raw_image:  (15532 ticks, 0.016 sec)
-PASS test_dbus_notify_colors:  (11761 ticks, 0.012 sec)
-PASS test_server_caps:  (9285 ticks, 0.009 sec)
-PASS test_server_caps:  (5234 ticks, 0.005 sec)
-PASS test_server_caps:  (5282 ticks, 0.005 sec)
-PASS test_close_and_signal:  (22787 ticks, 0.023 sec)
-PASS test_signal_actioninvoked:  (17765 ticks, 0.018 sec)
-PASS test_signal_activationtoken:  (25422 ticks, 0.025 sec)
-PASS test_signal_length_propertieschanged:  (21675 ticks, 0.022 sec)
-PASS test_signal_paused_propertieschanged_pause:  (13428 ticks, 0.013 sec)
-PASS test_signal_paused_propertieschanged_unpause:  (11159 ticks, 0.011 sec)
-PASS test_timeout_overflow:  (9836 ticks, 0.010 sec)
-PASS test_override_dbus_timeout:  (11685 ticks, 0.012 sec)
-PASS test_match_dbus_timeout:  (12760 ticks, 0.013 sec)
-PASS test_timeout:  (9839 ticks, 0.010 sec)
-PASS test_clearhistory_and_signal:  (22005 ticks, 0.022 sec)
-PASS test_removehistory_and_signal:  (16792 ticks, 0.017 sec)
-PASS test_dbus_cb_dunst_NotificationListHistory:  (19632 ticks, 0.020 sec)
-PASS test_dbus_cb_dunst_RuleEnable:  (21137 ticks, 0.021 sec)
-PASS test_dbus_cb_dunst_RuleList:  (13220 ticks, 0.013 sec)
-PASS assert_methodlists_sorted:  (372 ticks, 0.000 sec)
-PASS test_dbus_teardown:  (15030 ticks, 0.015 sec)
+PASS test_dbus_init:  (377101 ticks, 0.377 sec)
+PASS test_get_fdn_daemon_info:  (123918 ticks, 0.124 sec)
+PASS test_dbus_cb_dunst_Properties_Get:  (1112 ticks, 0.001 sec)
+PASS test_dbus_cb_dunst_Properties_Set:  (29482 ticks, 0.029 sec)
+PASS test_dbus_cb_dunst_Properties_Set_pause_level:  (13777 ticks, 0.014 sec)
+PASS test_empty_notification:  (16404 ticks, 0.016 sec)
+PASS test_basic_notification:  (8843 ticks, 0.009 sec)
+PASS test_invalid_notification:  (916 ticks, 0.001 sec)
+PASS test_hint_transient:  (64896 ticks, 0.065 sec)
+PASS test_hint_progress:  (50489 ticks, 0.050 sec)
+PASS test_hint_icons:  (7922 ticks, 0.008 sec)
+PASS test_hint_category:  (8350 ticks, 0.008 sec)
+PASS test_hint_desktop_entry:  (7017 ticks, 0.007 sec)
+PASS test_hint_urgency:  (35500 ticks, 0.035 sec)
+PASS test_hint_raw_image:  (16689 ticks, 0.017 sec)
+PASS test_dbus_notify_colors:  (11349 ticks, 0.011 sec)
+PASS test_server_caps:  (8433 ticks, 0.008 sec)
+PASS test_server_caps:  (5679 ticks, 0.006 sec)
+PASS test_server_caps:  (4925 ticks, 0.005 sec)
+PASS test_close_and_signal:  (21851 ticks, 0.022 sec)
+PASS test_signal_actioninvoked:  (17328 ticks, 0.017 sec)
+PASS test_signal_activationtoken:  (23848 ticks, 0.024 sec)
+PASS test_signal_length_propertieschanged:  (21651 ticks, 0.022 sec)
+PASS test_signal_paused_propertieschanged_pause:  (11614 ticks, 0.012 sec)
+PASS test_signal_paused_propertieschanged_unpause:  (11861 ticks, 0.012 sec)
+PASS test_timeout_overflow:  (8313 ticks, 0.008 sec)
+PASS test_override_dbus_timeout:  (10698 ticks, 0.011 sec)
+PASS test_match_dbus_timeout:  (8578 ticks, 0.009 sec)
+PASS test_timeout:  (10420 ticks, 0.010 sec)
+PASS test_clearhistory_and_signal:  (22939 ticks, 0.023 sec)
+PASS test_removehistory_and_signal:  (17213 ticks, 0.017 sec)
+PASS test_dbus_cb_dunst_NotificationListHistory:  (19382 ticks, 0.019 sec)
+PASS test_dbus_cb_dunst_RuleEnable:  (22322 ticks, 0.022 sec)
+PASS test_dbus_cb_dunst_RuleList:  (14598 ticks, 0.015 sec)
+PASS assert_methodlists_sorted:  (406 ticks, 0.000 sec)
+PASS test_dbus_teardown:  (7245 ticks, 0.007 sec)
 
-36 tests - 36 passed, 0 failed, 0 skipped (1194044 ticks, 1.194 sec)
+36 tests - 36 passed, 0 failed, 0 skipped (1126640 ticks, 1.127 sec)
 
 * Suite suite_setting:
-PASS test_dunstrc_markup:  (3762 ticks, 0.004 sec)
-PASS test_dunstrc_nomarkup:  (3029 ticks, 0.003 sec)
-PASS test_dunstrc_defaults:  (9261 ticks, 0.009 sec)
+PASS test_dunstrc_markup:  (3853 ticks, 0.004 sec)
+PASS test_dunstrc_nomarkup:  (3050 ticks, 0.003 sec)
+PASS test_dunstrc_defaults:  (10880 ticks, 0.011 sec)
 
-3 tests - 3 passed, 0 failed, 0 skipped (16313 ticks, 0.016 sec)
+3 tests - 3 passed, 0 failed, 0 skipped (18089 ticks, 0.018 sec)
 
 * Suite suite_icon_lookup:
-PASS test_load_theme_from_dir:  (90183 ticks, 0.090 sec)
-PASS test_find_icon:  (81276 ticks, 0.081 sec)
-PASS test_new_icon_overrides_raw_icon:  (110356 ticks, 0.110 sec)
-init_second_pass: a 752331425, c 2147483647, state 188082856
+PASS test_load_theme_from_dir:  (93753 ticks, 0.094 sec)
+PASS test_find_icon:  (82108 ticks, 0.082 sec)
+PASS test_new_icon_overrides_raw_icon:  (111553 ticks, 0.112 sec)
+init_second_pass: a 752350913, c 2147483647, state 188087728
 
-3 tests - 3 passed, 0 failed, 0 skipped (282163 ticks, 0.282 sec)
+3 tests - 3 passed, 0 failed, 0 skipped (287802 ticks, 0.288 sec)
 
 * Suite suite_draw:
-PASS test_layout_render_no_gaps:  (781150 ticks, 0.781 sec)
-PASS test_calculate_dimensions_height_min:  (10465 ticks, 0.010 sec)
-PASS test_calculate_dimensions_height_gaps:  (8189 ticks, 0.008 sec)
-PASS test_calculate_dimensions_height_no_gaps:  (5004 ticks, 0.005 sec)
-PASS test_calculate_dimensions_width_adds_two_frames:  (4090 ticks, 0.004 sec)
-PASS test_layout_from_notification_no_icon:  (794 ticks, 0.001 sec)
-PASS test_layout_from_notification_icon_off:  (792 ticks, 0.001 sec)
-PASS test_layout_from_notification:  (671 ticks, 0.001 sec)
-PASS test_menu_keyboard_focus_only_first_notification:  (3620 ticks, 0.004 sec)
-PASS test_menu_dynamic_width_widens_notification:  (102329 ticks, 0.102 sec)
-PASS test_menu_button_width_bounds_and_alignment:  (34887 ticks, 0.035 sec)
-PASS test_menu_rendering_is_scale_independent:  (105007 ticks, 0.105 sec)
-PASS test_calculate_dimensions_includes_menu:  (7735 ticks, 0.008 sec)
-PASS test_calculate_max_button_width_includes_padding:  (51285 ticks, 0.051 sec)
-PASS test_calculate_max_button_width_uses_pango_metrics:  (3171 ticks, 0.003 sec)
-PASS test_calculate_menu_height:  (32224 ticks, 0.032 sec)
-PASS test_layout_render_gaps:  (5530 ticks, 0.006 sec)
+PASS test_menu_dynamic_width_widens_notification:  (866923 ticks, 0.867 sec)
+PASS test_menu_button_width_bounds_and_alignment:  (40026 ticks, 0.040 sec)
+PASS test_menu_rendering_is_scale_independent:  (105874 ticks, 0.106 sec)
+PASS test_calculate_dimensions_includes_menu:  (7856 ticks, 0.008 sec)
+PASS test_calculate_max_button_width_includes_padding:  (45627 ticks, 0.046 sec)
+PASS test_calculate_max_button_width_uses_pango_metrics:  (3014 ticks, 0.003 sec)
+PASS test_calculate_menu_height:  (36698 ticks, 0.037 sec)
+PASS test_layout_render_gaps:  (21337 ticks, 0.021 sec)
+PASS test_layout_render_no_gaps:  (5066 ticks, 0.005 sec)
+PASS test_calculate_dimensions_height_min:  (5494 ticks, 0.005 sec)
+PASS test_calculate_dimensions_height_gaps:  (5069 ticks, 0.005 sec)
+PASS test_calculate_dimensions_height_no_gaps:  (4998 ticks, 0.005 sec)
+PASS test_calculate_dimensions_width_adds_two_frames:  (3899 ticks, 0.004 sec)
+PASS test_layout_from_notification_no_icon:  (692 ticks, 0.001 sec)
+PASS test_layout_from_notification_icon_off:  (733 ticks, 0.001 sec)
+PASS test_layout_from_notification:  (673 ticks, 0.001 sec)
+PASS test_menu_keyboard_focus_only_first_notification:  (3091 ticks, 0.003 sec)
 
-17 tests - 17 passed, 0 failed, 0 skipped (1166660 ticks, 1.167 sec)
+17 tests - 17 passed, 0 failed, 0 skipped (1166607 ticks, 1.167 sec)
 
 * Suite suite_rules:
-PASS test_pattern_match:  (4946 ticks, 0.005 sec)
-PASS test_pattern_match:  (12671 ticks, 0.013 sec)
-PASS test_pattern_match:  (49097 ticks, 0.049 sec)
-init_second_pass: a 752331429, c 2147483647, state 188082857
+PASS test_pattern_match:  (4996 ticks, 0.005 sec)
+PASS test_pattern_match:  (14344 ticks, 0.014 sec)
+PASS test_pattern_match:  (48873 ticks, 0.049 sec)
+init_second_pass: a 752350917, c 2147483647, state 188087729
 
-3 tests - 3 passed, 0 failed, 0 skipped (67057 ticks, 0.067 sec)
+3 tests - 3 passed, 0 failed, 0 skipped (68566 ticks, 0.069 sec)
 
 * Suite suite_input:
-PASS test_notification_at:  (2492 ticks, 0.002 sec)
-PASS test_get_notification_clickable_height_gaps:  (626 ticks, 0.001 sec)
-PASS test_menu_notification_skips_head_without_menu:  (4941 ticks, 0.005 sec)
-PASS test_get_notification_clickable_height_first:  (485 ticks, 0.000 sec)
-PASS test_get_notification_clickable_height_last:  (463 ticks, 0.000 sec)
-PASS test_get_notification_clickable_height_middle:  (403 ticks, 0.000 sec)
+PASS test_notification_at:  (2558 ticks, 0.003 sec)
+PASS test_get_notification_clickable_height_gaps:  (632 ticks, 0.001 sec)
+PASS test_menu_keyboard_keysyms:  (3331 ticks, 0.003 sec)
+PASS test_menu_notification_skips_head_without_menu:  (1972 ticks, 0.002 sec)
+PASS test_get_notification_clickable_height_first:  (3978 ticks, 0.004 sec)
+PASS test_menu_touch_and_mouse_buttons:  (2477 ticks, 0.002 sec)
+PASS test_get_notification_clickable_height_last:  (479 ticks, 0.000 sec)
+PASS test_get_notification_clickable_height_middle:  (399 ticks, 0.000 sec)
 
-6 tests - 6 passed, 0 failed, 0 skipped (10569 ticks, 0.011 sec)
+8 tests - 8 passed, 0 failed, 0 skipped (17243 ticks, 0.017 sec)
 
-Total: 230 tests (3304144 ticks, 3.304 sec), 3062 assertions
-Pass: 230, fail: 0, skip: 0.
-==464== 
-==464== HEAP SUMMARY:
-==464==     in use at exit: 1,071,714 bytes in 10,804 blocks
-==464==   total heap usage: 149,504 allocs, 138,700 frees, 30,782,705 bytes allocated
-==464== 
-==464== LEAK SUMMARY:
-==464==    definitely lost: 0 bytes in 0 blocks
-==464==    indirectly lost: 6,086 bytes in 276 blocks
-==464==      possibly lost: 1,600 bytes in 5 blocks
-==464==    still reachable: 170,649 bytes in 1,413 blocks
-==464==         suppressed: 876,563 bytes in 8,955 blocks
-==464== Reachable blocks (those to which a pointer was found) are not shown.
-==464== To see them, rerun with: --leak-check=full --show-leak-kinds=all
-==464== 
-==464== For lists of detected and suppressed errors, rerun with: -s
-==464== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 10 from 10)
-==466== 
-==466== HEAP SUMMARY:
-==466==     in use at exit: 138,859 bytes in 1,033 blocks
-==466==   total heap usage: 10,388 allocs, 9,355 frees, 959,508 bytes allocated
-==466== 
-==466== LEAK SUMMARY:
-==466==    definitely lost: 0 bytes in 0 blocks
-==466==    indirectly lost: 0 bytes in 0 blocks
-==466==      possibly lost: 744 bytes in 6 blocks
-==466==    still reachable: 123,201 bytes in 812 blocks
-==466==         suppressed: 11,178 bytes in 178 blocks
-==466== Reachable blocks (those to which a pointer was found) are not shown.
-==466== To see them, rerun with: --leak-check=full --show-leak-kinds=all
-==466== 
-==466== For lists of detected and suppressed errors, rerun with: -s
-==466== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+Total: 232 tests (3252968 ticks, 3.253 sec), 3078 assertions
+Pass: 232, fail: 0, skip: 0.
+==463== 
+==463== HEAP SUMMARY:
+==463==     in use at exit: 1,072,262 bytes in 10,818 blocks
+==463==   total heap usage: 149,521 allocs, 138,703 frees, 30,780,780 bytes allocated
+==463== 
+==463== LEAK SUMMARY:
+==463==    definitely lost: 0 bytes in 0 blocks
+==463==    indirectly lost: 6,086 bytes in 276 blocks
+==463==      possibly lost: 1,600 bytes in 5 blocks
+==463==    still reachable: 171,295 bytes in 1,425 blocks
+==463==         suppressed: 876,465 bytes in 8,957 blocks
+==463== Reachable blocks (those to which a pointer was found) are not shown.
+==463== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==463== 
+==463== For lists of detected and suppressed errors, rerun with: -s
+==463== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 10 from 10)
+==465== 
+==465== HEAP SUMMARY:
+==465==     in use at exit: 138,859 bytes in 1,033 blocks
+==465==   total heap usage: 10,388 allocs, 9,355 frees, 959,508 bytes allocated
+==465== 
+==465== LEAK SUMMARY:
+==465==    definitely lost: 0 bytes in 0 blocks
+==465==    indirectly lost: 0 bytes in 0 blocks
+==465==      possibly lost: 744 bytes in 6 blocks
+==465==    still reachable: 123,201 bytes in 812 blocks
+==465==         suppressed: 11,178 bytes in 178 blocks
+==465== Reachable blocks (those to which a pointer was found) are not shown.
+==465== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==465== 
+==465== For lists of detected and suppressed errors, rerun with: -s
+==465== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
