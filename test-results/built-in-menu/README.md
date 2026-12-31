@@ -26,34 +26,34 @@ The menu uses the Ubuntu warm palette (`#2c001e`, `#77216f`, `#e95420`,
 
 | # | Scenario | Screenshot |
 | --- | --- | --- |
-| 01 | `enable_menu = false` default behavior | [01][01] |
-| 02 | Two short action buttons fill the row | [02][02] |
-| 03 | Long action label ellipsized | [03][03] |
-| 04 | Five actions wrapped into two rows | [04][04] |
-| 05 | Fifteen actions at the five-row limit | [05][05] |
-| 06 | Sixteen actions exceed `menu_max_rows` | [06][06] |
-| 07 | Progress bar together with action menu | [07][07] |
-| 08 | Icon on top with action menu | [08][08] |
-| 09 | Icon on the left with action menu | [09][09] |
-| 10 | Two stacked notifications with menus | [10][10] |
-| 16 | Single action fills the row width | [16][16] |
-| 17 | No button frame (`menu_frame_width = 0`) | [17][17] |
-| 18 | Two columns (`menu_max_per_row = 2`) | [18][18] |
-| 19 | Notification without actions | [19][19] |
-| 20 | Low urgency colors | [20][20] |
+| 01 | `enable_menu = false` default behavior | ![01][01] |
+| 02 | Two short action buttons fill the row | ![02][02] |
+| 03 | Long action label ellipsized | ![03][03] |
+| 04 | Five actions wrapped into two rows | ![04][04] |
+| 05 | Fifteen actions at the five-row limit | ![05][05] |
+| 06 | Sixteen actions exceed `menu_max_rows` | ![06][06] |
+| 07 | Progress bar together with action menu | ![07][07] |
+| 08 | Icon on top with action menu | ![08][08] |
+| 09 | Icon on the left with action menu | ![09][09] |
+| 10 | Two stacked notifications with menus | ![10][10] |
+| 16 | Single action fills the row width | ![16][16] |
+| 17 | No button frame (`menu_frame_width = 0`) | ![17][17] |
+| 18 | Two columns (`menu_max_per_row = 2`) | ![18][18] |
+| 19 | Notification without actions | ![19][19] |
+| 20 | Low urgency colors | ![20][20] |
 
 ### Colors, HiDPI, and edge cases
 
 | # | Scenario | Screenshot |
 | --- | --- | --- |
-| 11 | Custom button background, text and frame colors | [11][11] |
-| 12 | `foreground` / `frame` enum color values | [12][12] |
-| 13 | Rounded corners and thicker frame | [13][13] |
-| 14 | Proportional font and Unicode/CJK labels | [14][14] |
-| 15 | HiDPI rendering (`scale = 2`) | [15][15] |
-| 21 | Menu hidden when it does not fit into `height.max` | [21][21] |
-| 22 | Large `corner_radius` clamped to half button height | [22][22] |
-| 23 | Transparent button background, outline-only style | [23][23] |
+| 11 | Custom button background, text and frame colors | ![11][11] |
+| 12 | `foreground` / `frame` enum color values | ![12][12] |
+| 13 | Rounded corners and thicker frame | ![13][13] |
+| 14 | Proportional font and Unicode/CJK labels | ![14][14] |
+| 15 | HiDPI rendering (`scale = 2`) | ![15][15] |
+| 21 | Menu hidden when it does not fit into `height.max` | ![21][21] |
+| 22 | Large `corner_radius` clamped to half button height | ![22][22] |
+| 23 | Transparent button background, outline-only style | ![23][23] |
 
 ### Wayland layer-shell keyboard focus
 
@@ -63,10 +63,10 @@ two-notification test, only the first notification's menu owns keyboard focus.
 
 | # | Scenario | Screenshot |
 | --- | --- | --- |
-| 24 | Layer-shell notification before focus click | [24][24] |
-| 25 | After focus click and Right arrow | [25][25] |
-| 26 | Two notifications, only first menu highlighted | [26][26] |
-| 27 | Two notifications after Right moves first menu focus | [27][27] |
+| 24 | Layer-shell notification before focus click | ![24][24] |
+| 25 | After focus click and Right arrow | ![25][25] |
+| 26 | Two notifications, only first menu highlighted | ![26][26] |
+| 27 | Two notifications after Right moves first menu focus | ![27][27] |
 
 ## Logs
 
