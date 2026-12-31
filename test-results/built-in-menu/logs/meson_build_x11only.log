@@ -1,0 +1,57 @@
+ninja: Entering directory `/results/work/builds/x11only'
+[1/54] Compiling C object src/dunst.p/log.c.o
+[2/54] Compiling C object src/dunst.p/output.c.o
+[3/54] Compiling C object src/dunst.p/icon-lookup.c.o
+[4/54] Compiling C object src/dunst.p/main.c.o
+[5/54] Compiling C object src/dunst.p/input.c.o
+[6/54] Compiling C object src/dunst.p/menu.c.o
+[7/54] Compiling C object src/dunst.p/dmenu.c.o
+[8/54] Compiling C object src/dunst.p/markup.c.o
+[9/54] Compiling C object src/dunst.p/dunst.c.o
+[10/54] Compiling C object src/dunst.p/rules.c.o
+[11/54] Compiling C object src/dunst.p/option_parser.c.o
+[12/54] Compiling C object src/dunst.p/ini.c.o
+[13/54] Compiling C object src/dunst.p/settings.c.o
+[14/54] Compiling C object src/dunst.p/queues.c.o
+[15/54] Compiling C object src/dunst.p/utils.c.o
+[16/54] Compiling C object src/dunst.p/notification.c.o
+[17/54] Compiling C object src/dunst.p/icon.c.o
+[18/54] Compiling C object src/dunst.p/x11_screen.c.o
+[19/54] Compiling C object test/test-runner.p/dunst.c.o
+[20/54] Compiling C object src/dunst.p/x11_x.c.o
+[21/54] Compiling C object test/test-runner.p/dmenu.c.o
+[22/54] Compiling C object test/test-runner.p/log.c.o
+[23/54] Compiling C object test/test-runner.p/misc.c.o
+[24/54] Compiling C object dunstify.p/dunstify.c.o
+[25/54] Compiling C object src/dunst.p/dbus.c.o
+[26/54] Compiling C object test/test-runner.p/ini.c.o
+[27/54] Compiling C object src/dunst.p/draw.c.o
+[28/54] Linking target dunstify
+[29/54] Compiling C object test/test-runner.p/icon-lookup.c.o
+[30/54] Compiling C object test/test-runner.p/input.c.o
+[31/54] Compiling C object test/test-runner.p/helpers.c.o
+[32/54] Compiling C object test/test-runner.p/markup.c.o
+[33/54] Compiling C object test/test-runner.p/menu.c.o
+[34/54] Compiling C object test/test-runner.p/setting.c.o
+[35/54] Compiling C object test/test-runner.p/.._src_output.c.o
+[36/54] Compiling C object test/test-runner.p/test.c.o
+[37/54] Generating docs/dunst1_pod2man with a custom command
+[38/54] Compiling C object test/test-runner.p/settings_data.c.o
+[39/54] Compiling C object test/test-runner.p/icon.c.o
+[40/54] Linking target src/dunst
+[41/54] Generating docs/dunstctl_pod2man with a custom command
+[42/54] Compiling C object test/test-runner.p/draw.c.o
+[43/54] Compiling C object test/test-runner.p/rules.c.o
+[44/54] Compiling C object test/test-runner.p/.._src_x11_screen.c.o
+[45/54] Compiling C object test/test-runner.p/dbus.c.o
+[46/54] Generating docs/dunstify_pod2man with a custom command
+[47/54] Compiling C object test/test-runner.p/.._src_settings.c.o
+[48/54] Compiling C object test/test-runner.p/option_parser.c.o
+[49/54] Generating docs/dunst5_pod2man with a custom command
+[50/54] Compiling C object test/test-runner.p/notification.c.o
+[51/54] Compiling C object test/test-runner.p/utils.c.o
+[52/54] Compiling C object test/test-runner.p/.._src_x11_x.c.o
+[53/54] Compiling C object test/test-runner.p/queues.c.o
+[54/54] Linking target test/test-runner
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /results/work/builds/x11only

@@ -1,0 +1,52 @@
+The Meson build system
+Version: 1.3.2
+Source dir: /work
+Build dir: /results/work/builds/waylandonly
+Build type: native build
+Project name: dunst
+Project version: 1.13.2 (2026-03-18)
+C compiler for the host machine: cc (gcc 13.3.0 "cc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0")
+C linker for the host machine: cc ld.bfd 2.42
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 1.8.1
+Run-time dependency cairo found: YES 1.18.0
+Run-time dependency glib-2.0 found: YES 2.80.0
+Run-time dependency gio-2.0 found: YES 2.80.0
+Run-time dependency gdk-pixbuf-2.0 found: YES 2.42.10
+Run-time dependency pangocairo found: YES 1.52.1
+Library rt found: YES
+Library m found: YES
+Dependency x11 skipped: feature x11 disabled
+Dependency xinerama skipped: feature x11 disabled
+Dependency xext skipped: feature x11 disabled
+Dependency xrandr skipped: feature x11 disabled
+Dependency xscrnsaver skipped: feature x11 disabled
+Run-time dependency wayland-client found: YES 1.22.0
+Run-time dependency wayland-protocols found: YES 1.45
+Run-time dependency wayland-cursor found: YES 1.22.0
+Run-time dependency xkbcommon found: YES 1.6.0
+Run-time dependency systemd found: YES 255
+Run-time dependency libnotify found: YES 0.8.3
+Build-time dependency wayland-scanner found: YES 1.22.0
+Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
+Configuring dunst.service using configuration
+Configuring dunst.systemd.service using configuration
+Program pod2man found: YES (/usr/bin/pod2man)
+Configuring dunst.1.pod using configuration
+Build targets in project: 7
+
+dunst 1.13.2 (2026-03-18)
+
+    X11 support                  : NO
+    Wayland support              : YES
+    Man pages                    : YES
+    Dunstify                     : YES
+    Install systemd service units: YES
+    Install shell completions    : YES
+
+  User defined options
+    wayland                      : enabled
+    x11                          : disabled
+
+Found ninja-1.11.1 at /usr/bin/ninja

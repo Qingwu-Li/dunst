@@ -1,0 +1,18 @@
+rm -f dunst src/dbus.o src/dmenu.o src/draw.o src/dunst.o src/icon-lookup.o src/icon.o src/ini.o src/input.o src/log.o src/main.o src/markup.o src/menu.o src/notification.o src/option_parser.o src/output.o src/queues.o src/rules.o src/settings.o src/utils.o src/wayland/foreign_toplevel.o src/wayland/libgwater-wayland.o src/wayland/pool-buffer.o src/wayland/wl.o src/wayland/wl_output.o src/wayland/wl_seat.o src/x11/screen.o src/x11/x.o src/dbus.d src/dmenu.d src/draw.d src/dunst.d src/icon-lookup.d src/icon.d src/ini.d src/input.d src/log.d src/main.d src/markup.d src/menu.d src/notification.d src/option_parser.d src/output.d src/queues.d src/rules.d src/settings.d src/utils.d src/wayland/foreign_toplevel.d src/wayland/libgwater-wayland.d src/wayland/pool-buffer.d src/wayland/wl.d src/wayland/wl_output.d src/wayland/wl_seat.d src/x11/screen.d src/x11/x.d test/dbus.d test/dmenu.d test/draw.d test/dunst.d test/helpers.d test/icon-lookup.d test/icon.d test/ini.d test/input.d test/log.d test/markup.d test/menu.d test/misc.d test/notification.d test/option_parser.d test/queues.d test/rules.d test/setting.d test/settings_data.d test/test.d test/utils.d
+rm -f org.knopwob.dunst.service
+rm -f dunst.systemd.service
+rm -f dunstify.o
+rm -f dunstify.d
+rm -f dunstify
+rm -f docs/dunst.1
+rm -f docs/dunst.1.pod
+rm -f docs/dunst.5
+rm -f docs/dunstctl.1
+rm -f docs/dunstify.1
+rm -fr docs/internal/html
+rm -fr docs/internal/coverage
+rm -f test/test test/*.o test/*.d
+find . -type f -name '*.gcov' -delete
+find . -type f -name '*.gcda' -delete
+find . -type f -name '*.gcno' -delete
+find . -type f -name '*.gcna' -delete

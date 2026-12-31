@@ -1,0 +1,2 @@
+PASS	layer_shell_keyboard_focus	Right+Return output=[cancel]
+PASS	layer_shell_multi_notification	first=[a2] second=[]

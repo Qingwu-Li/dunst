@@ -1,0 +1,63 @@
+make: Entering directory '/work'
+install -Dm755 dunst /work/install/testprefix/bin/dunst
+install -Dm644 docs/dunst.1 /work/install/testprefix/share/man/man1/dunst.1
+install -Dm644 docs/dunst.5 /work/install/testprefix/share/man/man5/dunst.5
+install -Dm644 docs/dunstctl.1 /work/install/testprefix/share/man/man1/dunstctl.1
+install -Dm644 docs/dunstify.1 /work/install/testprefix/share/man/man1/dunstify.1
+install -Dm755 dunstctl /work/install/testprefix/bin/dunstctl
+install -Dm644 dunstrc /work/install/sysconfdir/dunst/dunstrc
+install -Dm644 org.knopwob.dunst.service /work/install/dbus/org.knopwob.dunst.service
+install -Dm644 dunst.systemd.service /work/install/systemd/dunst.service
+install -Dm755 dunstify /work/install/testprefix/bin/dunstify
+install -Dm644 completions/dunst.bashcomp /work/install/testprefix/share/bash-completion/completions/dunst
+install -Dm644 completions/dunstctl.bashcomp /work/install/testprefix/share/bash-completion/completions/dunstctl
+install -Dm644 completions/_dunst.zshcomp /work/install/testprefix/share/zsh/site-functions/_dunst
+install -Dm644 completions/_dunstctl.zshcomp /work/install/testprefix/share/zsh/site-functions/_dunstctl
+install -Dm644 completions/dunst.fishcomp /work/install/testprefix/share/fish/vendor_completions.d/dunst.fish
+install -Dm644 completions/dunstctl.fishcomp /work/install/testprefix/share/fish/vendor_completions.d/dunstctl.fish
+install -Dm644 completions/dunstify.bashcomp /work/install/testprefix/share/bash-completion/completions/dunstify
+install -Dm644 completions/_dunstify.zshcomp /work/install/testprefix/share/zsh/site-functions/_dunstify
+install -Dm644 completions/dunstify.fishcomp /work/install/testprefix/share/fish/vendor_completions.d/dunstify.fish
+make: Leaving directory '/work'
+make: Entering directory '/work'
+rm -f /work/install/dbus/org.knopwob.dunst.service
+rm -f /work/install/systemd/dunst.service
+rm -f /work/install/testprefix/bin/dunstctl
+rm -f /work/install/testprefix/share/bash-completion/completions/dunst
+rm -f /work/install/testprefix/share/bash-completion/completions/dunstctl
+rm -f /work/install/testprefix/share/bash-completion/completions/dunstify
+rm -f /work/install/testprefix/share/zsh/site-functions/_dunst
+rm -f /work/install/testprefix/share/zsh/site-functions/_dunstctl
+rm -f /work/install/testprefix/share/zsh/site-functions/_dunstify
+rm -f /work/install/testprefix/share/fish/vendor_completions.d/dunst.fish
+rm -f /work/install/testprefix/share/fish/vendor_completions.d/dunstctl.fish
+rm -f /work/install/testprefix/share/fish/vendor_completions.d/dunstify.fish
+rm -f /work/install/testprefix/bin/dunst
+rm -f /work/install/testprefix/bin/dunstify
+rm -f /work/install/testprefix/share/man/man1/dunst.1
+rm -f /work/install/testprefix/share/man/man5/dunst.5
+rm -f /work/install/testprefix/share/man/man1/dunstctl.1
+rm -f /work/install/testprefix/share/man/man1/dunstify.1
+make: Leaving directory '/work'
+make: Entering directory '/work'
+rm -f /work/install/dbus/org.knopwob.dunst.service
+rm -f /work/install/systemd/dunst.service
+rm -f /work/install/testprefix/bin/dunstctl
+rm -f /work/install/testprefix/share/bash-completion/completions/dunst
+rm -f /work/install/testprefix/share/bash-completion/completions/dunstctl
+rm -f /work/install/testprefix/share/bash-completion/completions/dunstify
+rm -f /work/install/testprefix/share/zsh/site-functions/_dunst
+rm -f /work/install/testprefix/share/zsh/site-functions/_dunstctl
+rm -f /work/install/testprefix/share/zsh/site-functions/_dunstify
+rm -f /work/install/testprefix/share/fish/vendor_completions.d/dunst.fish
+rm -f /work/install/testprefix/share/fish/vendor_completions.d/dunstctl.fish
+rm -f /work/install/testprefix/share/fish/vendor_completions.d/dunstify.fish
+rm -f /work/install/testprefix/bin/dunst
+rm -f /work/install/testprefix/bin/dunstify
+rm -f /work/install/testprefix/share/man/man1/dunst.1
+rm -f /work/install/testprefix/share/man/man5/dunst.5
+rm -f /work/install/testprefix/share/man/man1/dunstctl.1
+rm -f /work/install/testprefix/share/man/man1/dunstify.1
+rm -f /work/install/sysconfdir/dunst/dunstrc
+rmdir --ignore-fail-on-non-empty /work/install/sysconfdir/dunst
+make: Leaving directory '/work'

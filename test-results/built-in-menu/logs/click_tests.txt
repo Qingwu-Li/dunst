@@ -1,0 +1,8 @@
+PASS	basic_2_actions_scale_1	N=2 col=1 row=0 scale=1 click=(287,88) output=[act1]
+PASS	basic_3_actions_scale_1_5	N=3 col=2 row=0 scale=1.5 click=(526,128) output=[act2]
+PASS	basic_3_actions_scale_2	N=3 col=0 row=0 scale=2 click=(190,172) output=[act0]
+PASS	multirow_6_actions_second_row	N=6 col=2 row=1 scale=1 click=(351,126) output=[act5]
+PASS	multirow_15_actions_last_row	N=15 col=2 row=4 scale=1 click=(351,240) output=[act14]
+PASS	overflow_16_actions_no_button	N=16 col=0 row=0 scale=1 click=(95,-140) output=[]
+PASS	body_click_closes_notification	N=2 col=0 row=0 scale=1 click=(223,45) output=[2]
+PASS	stacked_second_notification	N=2 scale=1 click=(223,178) A=[] B=[actB]

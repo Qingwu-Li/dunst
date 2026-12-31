@@ -1,0 +1,69 @@
+ninja: Entering directory `/results/work/builds/both'
+[1/66] Compiling C object src/dunst.p/log.c.o
+[2/66] Compiling C object src/dunst.p/output.c.o
+[3/66] Compiling C object src/dunst.p/menu.c.o
+[4/66] Compiling C object src/dunst.p/main.c.o
+[5/66] Compiling C object src/dunst.p/ini.c.o
+[6/66] Compiling C object src/dunst.p/input.c.o
+[7/66] Compiling C object src/dunst.p/markup.c.o
+[8/66] Compiling C object src/dunst.p/dunst.c.o
+[9/66] Compiling C object src/dunst.p/dmenu.c.o
+[10/66] Compiling C object src/dunst.p/settings.c.o
+[11/66] Compiling C object src/dunst.p/option_parser.c.o
+[12/66] Compiling C object src/dunst.p/queues.c.o
+[13/66] Compiling C object src/dunst.p/icon-lookup.c.o
+[14/66] Compiling C object src/dunst.p/icon.c.o
+[15/66] Compiling C object src/dunst.p/utils.c.o
+[16/66] Compiling C object src/dunst.p/notification.c.o
+[17/66] Compiling C object src/dunst.p/rules.c.o
+[18/66] Compiling C object src/dunst.p/dbus.c.o
+[19/66] Compiling C object src/dunst.p/wayland_pool-buffer.c.o
+[20/66] Compiling C object src/dunst.p/wayland_foreign_toplevel.c.o
+[21/66] Compiling C object src/dunst.p/wayland_wl_output.c.o
+[22/66] Compiling C object src/dunst.p/draw.c.o
+[23/66] Compiling C object src/dunst.p/wayland_libgwater-wayland.c.o
+[24/66] Compiling C object src/dunst.p/x11_x.c.o
+[25/66] Compiling C object src/dunst.p/x11_screen.c.o
+[26/66] Compiling C object src/dunst.p/wayland_wl_seat.c.o
+[27/66] Compiling C object dunstify.p/dunstify.c.o
+[28/66] Compiling C object test/test-runner.p/misc.c.o
+[29/66] Compiling C object src/dunst.p/wayland_wl.c.o
+[30/66] Compiling C object test/test-runner.p/log.c.o
+[31/66] Compiling C object test/test-runner.p/dmenu.c.o
+[32/66] Compiling C object test/test-runner.p/dunst.c.o
+[33/66] Compiling C object test/test-runner.p/ini.c.o
+[34/66] Compiling C object test/test-runner.p/helpers.c.o
+[35/66] Compiling C object test/test-runner.p/input.c.o
+[36/66] Linking target dunstify
+[37/66] Linking target src/dunst
+[38/66] Compiling C object test/test-runner.p/icon-lookup.c.o
+[39/66] Compiling C object test/test-runner.p/markup.c.o
+[40/66] Compiling C object test/test-runner.p/.._src_output.c.o
+[41/66] Compiling C object test/test-runner.p/setting.c.o
+[42/66] Compiling C object test/test-runner.p/menu.c.o
+[43/66] Compiling C object test/test-runner.p/settings_data.c.o
+[44/66] Compiling C object test/test-runner.p/icon.c.o
+[45/66] Compiling C object test/test-runner.p/rules.c.o
+[46/66] Compiling C object test/test-runner.p/.._src_settings.c.o
+[47/66] Generating docs/dunst1_pod2man with a custom command
+[48/66] Compiling C object test/test-runner.p/.._src_wayland_foreign_toplevel.c.o
+[49/66] Compiling C object test/test-runner.p/.._src_wayland_libgwater-wayland.c.o
+[50/66] Compiling C object test/test-runner.p/utils.c.o
+[51/66] Compiling C object test/test-runner.p/notification.c.o
+[52/66] Compiling C object test/test-runner.p/draw.c.o
+[53/66] Compiling C object test/test-runner.p/.._src_wayland_pool-buffer.c.o
+[54/66] Compiling C object test/test-runner.p/.._src_x11_x.c.o
+[55/66] Generating docs/dunstify_pod2man with a custom command
+[56/66] Compiling C object test/test-runner.p/dbus.c.o
+[57/66] Generating docs/dunstctl_pod2man with a custom command
+[58/66] Generating docs/dunst5_pod2man with a custom command
+[59/66] Compiling C object test/test-runner.p/test.c.o
+[60/66] Compiling C object test/test-runner.p/.._src_x11_screen.c.o
+[61/66] Compiling C object test/test-runner.p/option_parser.c.o
+[62/66] Compiling C object test/test-runner.p/.._src_wayland_wl_output.c.o
+[63/66] Compiling C object test/test-runner.p/.._src_wayland_wl_seat.c.o
+[64/66] Compiling C object test/test-runner.p/queues.c.o
+[65/66] Compiling C object test/test-runner.p/.._src_wayland_wl.c.o
+[66/66] Linking target test/test-runner
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /results/work/builds/both
